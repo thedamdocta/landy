@@ -1,0 +1,81 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+.container {
+  text-align: center;
+  max-width: 600px;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #9ca3af;
+  margin-bottom: 3rem;
+  font-weight: 300;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.info-card p {
+  margin: 0.5rem 0;
+  color: #d1d5db;
+}
+
+.info-card strong {
+  color: #f3f4f6;
+  font-weight: 600;
+}
+
+.status {
+  color: #10b981 !important;
+  font-weight: 500;
+  margin-top: 1rem !important;
+}
+
+.placeholder {
+  background: rgba(102, 126, 234, 0.1);
+  border: 2px dashed rgba(102, 126, 234, 0.3);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  margin-top: 2rem;
+}
+
+.placeholder p {
+  color: #9ca3af;
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.placeholder p:first-child {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.note {
+  color: #667eea !important;
+  font-weight: 500;
+  font-size: 0.95rem !important;
+}
